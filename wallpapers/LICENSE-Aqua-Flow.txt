@@ -2,9 +2,10 @@ MC2 Personal Use License - Aqua Flow
 
 Copyright (c) 2026 the MC2 project author.
 
-The author permits downloading and using aqua-flow.mkv as wallpaper on
+The author permits downloading and using the Aqua Flow light and dark wallpapers on
 personal devices. Commercial use and public redistribution require
 permission from the author. The author authorizes the official MC2 assets
-and package repositories to distribute this file for personal use.
+and package repositories to distribute these files for personal use.
 
-This license applies only to aqua-flow.mkv.
+This license applies only to aqua-flow*.mkv and aqua-flow*.png, including
+their compatibility aliases.
